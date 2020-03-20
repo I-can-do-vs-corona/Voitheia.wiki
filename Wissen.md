@@ -8,5 +8,5 @@
 | Alex |||||x|
 | Christoph|x|||||x|x||X
 | Kevin |x|x|||||||x
-| Sophie |||||||||x
+| Sophie ||x|||||||x
 | Marcel |||x
