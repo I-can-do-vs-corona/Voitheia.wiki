@@ -7,6 +7,6 @@
 | Andi|x|x||||x|||
 | Alex |||||x|
 | Christoph|x|||||x|x||X
-| Kevin |
+| Kevin |x|x|||||||x
 | Sophie |||||||||x
 | Marcel |||x
